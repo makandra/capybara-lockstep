@@ -10,7 +10,7 @@ This project adheres to [Semantic Versioning](http://semver.org/spec/v2.0.0.html
 
 ## Compatible changes
 
--
+- Fix a `NoMethodError` when calling `visit` with an object that is not a string, like a `URI`.
 
 
 # 2.4.1 - 2026-11-20

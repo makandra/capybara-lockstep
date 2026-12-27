@@ -624,6 +624,12 @@ describe 'synchronization' do
       expect(page).to have_content('Root page')
     end
 
+    it 'accepts a URI object' do
+      visit(URI('/'))
+
+      expect(page).to have_content('Root page')
+    end
+
   end
 
 end
